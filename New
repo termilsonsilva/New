@@ -166,7 +166,36 @@ return Lulucka.c.acerola.Ap(h2o(9););
 												
 												Lulucka(Black(56))	{boolean
 														
-														1. for:1-7_0||1;8-9_0&0;10-16_0||1{
+														1. for:2(2-18)0||1{
+		Lulucka.c.acerola.System.out.print(A.4(j*(i)));
+										return c.acerola.Lulucka.Ap[i]([b]^1+factorial(0)=[a]^0+factorial(1));
+										return super(0);
+														return children(c);
+						}
+				
+		boolean 
+														2. for:2(22-38)0||1{
+		Lulucka.c.acerola.System.out.print(A.4(j*(i)));
+										return c.acerola.Lulucka.Ap[i]([b]^1+factorial(0)=[a]^0+factorial(1));
+								return super(0);
+						return children(c);
+						}
+						1. for:2(12-28)0||1{
+		Lulucka.c.acerola.System.out.print(A.4(j*(i)));
+										return c.acerola.Lulucka.Ap[i]([b]^1+factorial(0)=[a]^0+factorial(1));
+										return super(0);
+														return children(c);
+						}
+         2. for:2(32-48)0||1{
+		Lulucka.c.acerola.System.out.print(A.4(j*(i)));
+										return c.acerola.Lulucka.Ap[i]([b]^1+factorial(0)=[a]^0+factorial(1));
+										return super(0);
+														return children(c);
+						}
+
+
+
+/*1. for:1-7_0||1;8-9_0&0;10-16_0||1{
 		Lulucka.c.acerola.System.out.print(A.4(j*(i)));
 										return c.acerola.Lulucka.Ap[i]([b]^1+factorial(0)=[a]^0+factorial(1));
 										return super(0);
@@ -189,7 +218,11 @@ return Lulucka.c.acerola.Ap(h2o(9););
 														return c.acerola.Lulucka.Ap[i]([b]^1+factorial(0)=[a]^0+factorial(1));
 										}
 						
-			boolean 1. for:61-65_1||0{
+			boolean*/
+
+
+
+ 1. for:61-65_1||0{
 		Lulucka.c.acerola.System.out.print(A.4(j*(i)));
 								return c.acerola.Lulucka.Ap[i]([b]^1+factorial(0)=[a]^0+factorial(1));
 				}					
